@@ -71,7 +71,7 @@ streams:
   hevort: >
     exec:ffmpeg -hide_banner -loglevel error
     -hwaccel vaapi -hwaccel_output_format vaapi -vaapi_device /dev/dri/renderD128
-    -f mjpeg -i http://127.0.0.1:8080/?action=stream
+    -use_wallclock_as_timestamps 1 -f mjpeg -i http://127.0.0.1:8080/?action=stream
     -f lavfi -i color=c=black@0.0:s=540x140:r=2,format=bgra
     -filter_complex [1:v]drawtext=fontfile=/usr/local/share/fonts/ibm-plex-sans/IBMPlexSans-Regular.ttf:textfile=/run/cam-overlay/overlay.txt:reload=1:fontsize=40:fontcolor=white:shadowcolor=black@0.6:shadowx=2:shadowy=2:line_spacing=4:x=w-tw-12:y=12,hwupload[o];[0:v]scale_vaapi=format=nv12[m];[m][o]overlay_vaapi=x=W-w-12:y=12[v]
     -map [v]
