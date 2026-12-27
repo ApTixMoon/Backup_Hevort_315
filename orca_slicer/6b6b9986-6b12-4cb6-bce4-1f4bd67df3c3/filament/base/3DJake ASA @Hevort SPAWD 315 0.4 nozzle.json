@@ -33,13 +33,13 @@
 		"0"
 	],
 	"chamber_temperature": [
-		"55"
+		"60"
 	],
 	"close_additional_fan_first_x_layers": [
 		"1"
 	],
 	"close_fan_the_first_x_layers": [
-		"2"
+		"3"
 	],
 	"compatible_printers": [
 		"Hevort SPAWD 315 0.4 nozzle"
@@ -98,6 +98,9 @@
 	"filament_change_length": [
 		"10"
 	],
+	"filament_change_length_nc": [
+		"10"
+	],
 	"filament_cooling_before_tower": [
 		"10"
 	],
@@ -119,11 +122,38 @@
 	"filament_deretraction_speed": [
 		"nil"
 	],
+	"filament_dev_ams_drying_ams_limitations": [
+		""
+	],
+	"filament_dev_ams_drying_heat_distortion_temperature": [
+		"0"
+	],
+	"filament_dev_ams_drying_temperature": [
+		"0"
+	],
+	"filament_dev_ams_drying_time": [
+		"0"
+	],
+	"filament_dev_chamber_drying_bed_temperature": [
+		"0"
+	],
+	"filament_dev_chamber_drying_time": [
+		"0"
+	],
+	"filament_dev_drying_cooling_temperature": [
+		"0"
+	],
+	"filament_dev_drying_softening_temperature": [
+		"0"
+	],
 	"filament_diameter": [
 		"1.75"
 	],
 	"filament_end_gcode": [
 		"; filament end gcode \n;M106 P3 S0\n"
+	],
+	"filament_extruder_compatibility": [
+		"0"
 	],
 	"filament_extruder_variant": [
 		"Direct Drive Standard"
@@ -132,6 +162,9 @@
 		"0.98"
 	],
 	"filament_flush_temp": [
+		"0"
+	],
+	"filament_flush_temp_fast": [
 		"0"
 	],
 	"filament_flush_volumetric_speed": [
@@ -180,13 +213,50 @@
 	"filament_notes": [
 		""
 	],
+	"filament_plugin_config_overrides": "",
+	"filament_pre_cooling_temperature": [
+		"0"
+	],
+	"filament_pre_cooling_temperature_nc": [
+		"0"
+	],
+	"filament_preheat_temperature_delta": [
+		"0"
+	],
+	"filament_prime_volume": [
+		"45"
+	],
+	"filament_prime_volume_nc": [
+		"60"
+	],
 	"filament_printable": [
 		"3"
 	],
 	"filament_ramming_parameters": [
 		"120 100 6.6 6.8 7.2 7.6 7.9 8.2 8.7 9.4 9.9 10.0| 0.05 6.6 0.45 6.8 0.95 7.8 1.45 8.3 1.95 9.7 2.45 10 2.95 7.6 3.45 7.6 3.95 7.6 4.45 7.6 4.95 7.6"
 	],
+	"filament_ramming_travel_time": [
+		"0"
+	],
+	"filament_ramming_travel_time_nc": [
+		"0"
+	],
+	"filament_ramming_volumetric_speed": [
+		"-1"
+	],
+	"filament_ramming_volumetric_speed_nc": [
+		"-1"
+	],
+	"filament_retract_after_wipe": [
+		"nil"
+	],
 	"filament_retract_before_wipe": [
+		"nil"
+	],
+	"filament_retract_length_nc": [
+		"nil"
+	],
+	"filament_retract_length_toolchange": [
 		"nil"
 	],
 	"filament_retract_lift_above": [
@@ -199,6 +269,9 @@
 		"nil"
 	],
 	"filament_retract_restart_extra": [
+		"nil"
+	],
+	"filament_retract_restart_extra_toolchange": [
 		"nil"
 	],
 	"filament_retract_when_changing_layer": [
@@ -287,15 +360,18 @@
 		"5"
 	],
 	"hot_plate_temp": [
-		"100"
+		"110"
 	],
 	"hot_plate_temp_initial_layer": [
-		"100"
+		"110"
 	],
 	"idle_temperature": [
 		"0"
 	],
 	"inherits": "",
+	"initial_layer_fan_speed": [
+		"-1"
+	],
 	"internal_bridge_fan_speed": [
 		"-1"
 	],
@@ -319,7 +395,7 @@
 		"220"
 	],
 	"overhang_fan_speed": [
-		"35"
+		"60"
 	],
 	"overhang_fan_threshold": [
 		"25%"
@@ -355,7 +431,7 @@
 		"35"
 	],
 	"support_material_interface_fan_speed": [
-		"-1"
+		"65"
 	],
 	"temperature_vitrification": [
 		"100"

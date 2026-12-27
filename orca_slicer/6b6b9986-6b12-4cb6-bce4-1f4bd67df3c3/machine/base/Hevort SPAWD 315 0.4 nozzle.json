@@ -167,11 +167,11 @@
 		"0"
 	],
 	"machine_max_jerk_x": [
-		"0",
+		"20",
 		"0"
 	],
 	"machine_max_jerk_y": [
-		"0",
+		"20",
 		"0"
 	],
 	"machine_max_jerk_z": [
@@ -249,10 +249,10 @@
 	"print_host": "192.168.30.252",
 	"print_host_webui": "",
 	"printable_area": [
-		"-3x-2",
-		"300x-2",
-		"300x301",
-		"-3x301"
+		"-2.9x-1.9",
+		"300.1x-1.9",
+		"300.1x301.1",
+		"-2.9x301.1"
 	],
 	"printable_height": "450",
 	"printer_agent": "",
